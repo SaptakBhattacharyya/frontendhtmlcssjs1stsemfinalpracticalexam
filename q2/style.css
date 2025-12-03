@@ -1,0 +1,21 @@
+body {
+    min-height: 100vh; 
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+}
+.container {
+    display: flex; 
+    background-color: #ffffff;
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: #007BFF;
+    color: white;
+    display: flex;
+    border: 1px solid black;
+    justify-content: center;
+    align-items: center;
+}
